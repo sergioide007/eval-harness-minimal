@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eval-harness-minimal"
+version = "1.0.0"
+description = "Minimal agentic testing pyramid: deterministic checks + LLM-as-judge, with cost reported beside quality. Companion code for Código Sintético / Synthetic Code (Chapter 13)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sergio Perez Ruiz" }]
+keywords = ["llm", "agents", "evals", "llm-as-judge", "testing", "ci"]
+dependencies = []  # core is standard-library only
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.39"]  # only for the real judge adapter
+
+[project.urls]
+Book = "https://github.com/sergioide007"
+
+[tool.setuptools.packages.find]
+include = ["eval_harness*"]
